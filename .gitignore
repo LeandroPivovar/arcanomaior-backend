@@ -1,0 +1,16 @@
+# Ignorar o arquivo .env (nunca commitar chaves de API!)
+.env
+
+# Cache e bytecode Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Arquivos de efemérides baixados pelo libephemeris
+*.leb2
+
+# Ambientes virtuais
+venv/
+.venv/
+env/

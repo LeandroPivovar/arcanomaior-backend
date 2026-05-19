@@ -1,0 +1,6 @@
+libephemeris>=2.0.0
+Flask>=3.0.0
+Flask-CORS>=4.0.0
+pytz>=2024.1
+google-generativeai>=0.8.0
+python-dotenv>=1.0.0
